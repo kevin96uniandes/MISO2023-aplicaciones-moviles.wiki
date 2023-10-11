@@ -7,7 +7,7 @@
 * [Reuniones](Reuniones‐sprint‐1) 
 ---------
 ### Sprint 2
-* [Reuniones](Documento-de-arquitectura)
+* [Reuniones](Reuniones-sprint-2)
 ---------
 ### Sprint 3
 * [Reuniones](Documento-de-arquitectura)
