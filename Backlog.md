@@ -12,6 +12,7 @@ En esta sección podrás encontrar el backlog de las historias de usuario separa
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
 |:----|:----|:----|:----|:----|:----|
 |[HU02](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU02)|Consultar la información detallada de un album|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el| 5|@kevin96uniandes| @|
+|[HU09](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU09)|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión| 8|@jaromerog12| @|
 
 ### Historias de usuario sprint 3
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
