@@ -10,6 +10,7 @@ En esta sección podrás encontrar el backlog de las historias de usuario separa
 ### Historias de usuario sprint 2
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
 |:----|:----|:----|:----|:----|:----|
+|HU02|Consultar la información detallada de un album|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el| 5|@kevin96uniandes| @|
 
 ### Historias de usuario sprint 3
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
