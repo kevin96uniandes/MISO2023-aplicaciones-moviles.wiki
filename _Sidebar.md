@@ -1,5 +1,5 @@
 ### Sprint inception
-* [Backlog de historias de usuario](Canvan-de-equipo)
+* [Backlog de historias de usuario](Backlog)
 * [Mapa UI](Canvan-de-equipo)
 * [Acuerdos y metodologia de trabajo]
 ----------
