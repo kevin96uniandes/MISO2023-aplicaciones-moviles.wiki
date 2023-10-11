@@ -18,3 +18,4 @@ En esta sección podrás encontrar el backlog de las historias de usuario separa
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
 |:----|:----|:----|:----|:----|:----|
 |[HU08](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU08)|Agregar álbum a coleccionista|Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo| 8 |@kevin96uniandes| @|
+|[HU10](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU10)|Agregar artistas favoritos|Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales| 8|@jaromerog12| @|
