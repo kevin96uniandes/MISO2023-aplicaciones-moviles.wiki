@@ -6,7 +6,7 @@ En esta sección podrás encontrar el backlog de las historias de usuario separa
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
 |:----|:----|:----|:----|:----|:----|
 |[HU01](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU01)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que mas la interesan| 3|@kevin96uniandes| @|
-|[HU07](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU07)|Crear álbum|Como usuario quiero agregar un álbum para enriquecer la colección| 3|@jaromerog12| @|
+|[HU07](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU07)|Crear álbum|Como usuario quiero agregar un álbum para enriquecer la colección| 8|@jaromerog12| @|
 
 ### Historias de usuario sprint 2
 |Código|Nombre|Descripción|Puntos historia usuario|Detalla|Revisa|
