@@ -10,4 +10,4 @@
 * [Reuniones](Reuniones-sprint-2)
 ---------
 ### Sprint 3
-* [Reuniones](Documento-de-arquitectura)
+* [Reuniones](Reuniones-sprint-3)
