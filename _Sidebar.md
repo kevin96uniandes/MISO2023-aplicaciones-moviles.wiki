@@ -4,7 +4,7 @@
 * [Acuerdos y metodología de trabajo](Acuerdos-y-metodología-de-trabajo)
 ----------
 ### Sprint 1
-* [Reuniones](Historias-de-usuario) 
+* [Reuniones](Reuniones‐sprint‐1) 
 ---------
 ### Sprint 2
 * [Reuniones](Documento-de-arquitectura)
