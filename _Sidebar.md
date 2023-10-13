@@ -1,6 +1,5 @@
 ### Sprint inception
 * [Backlog de historias de usuario](Backlog)
-* [Mapa UI](Mapa-UI)
 * [Acuerdos y metodología de trabajo](Acuerdos-y-metodología-de-trabajo)
 ----------
 ### Sprint 1
