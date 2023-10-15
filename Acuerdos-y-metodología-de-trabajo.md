@@ -26,3 +26,7 @@
 * Dado que estaremos trabajando en simultanea en diferentes historias de usuario, usaremos “”git flow” como metodología de integración entre ramas
 * Al finalizar cada entrega, el equipo realizara una retrospectiva con el fin de identificar las fortalezas y aspectos a mejorar para futuras entregas.
 * Cada reunión deberá quedar debidamente documentada a través de actas de reunión y de ser necesario grabaciones.
+
+### Acta de Reunión
+
+[Link del acta](https://uniandes-my.sharepoint.com/:w:/g/personal/lj_torresm1_uniandes_edu_co/Ea7tTpYbAyZPtZSiQ4jkPd0BO26uwLv-_ebDwpimG7ZEHw?e=VX6MfJ)
