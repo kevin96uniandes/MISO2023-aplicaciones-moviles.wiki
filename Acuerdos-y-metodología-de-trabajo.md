@@ -20,7 +20,7 @@
 
 ### Metodología de trabajo
 
-* Realizaremos dos reuniones semanales, martes y sábado de 6 pm a 7 pm, se realizarán reuniones extraordinarias en otros espacios de la semana de ser necesario.
+* Realizaremos dos reuniones semanales, lunes y sábado de 6 pm a 7 pm, se realizarán reuniones extraordinarias en otros espacios de la semana de ser necesario.
 * Los canales de comunicación designados por el equipo serán slack y teams en los casos que sea necesario grabar la sesión.
 * El seguimiento de los avances se realizará en el tablero de tareas ligado al repositorio github.
 * Dado que estaremos trabajando en simultanea en diferentes historias de usuario, usaremos “”git flow” como metodología de integración entre ramas
