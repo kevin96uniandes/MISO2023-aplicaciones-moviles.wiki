@@ -1,7 +1,7 @@
 ### Sprint inception
 * [Backlog de historias de usuario](Backlog)
 * [Acuerdos y metodología de trabajo](Acuerdos-y-metodología-de-trabajo)
-* [Diseño UX](https://www.figma.com/file/rQQAERuUYmyVNUE8WxUECa/Spotify-UI-(Community)?type=design&node-id=0%3A1&mode=design&t=ti4dZXY15URzU4RN-1)
+* [Diseño UX](https://www.figma.com/file/rQQAERuUYmyVNUE8WxUECa/Spotify-UI-(Community)?type=design&node-id=274%3A246&mode=design&t=6bkjDsMPKa2vbwT9-1)
 * [Reuniones](Renuiones-Sprint-Inception)
 ----------
 ### Sprint 1
