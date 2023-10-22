@@ -16,3 +16,6 @@ Reunión lunes 16 de octubre de 2023
 
 Reunión sábado 21 de octubre de 2023
 
+[Acta de reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/ae_silva10_uniandes_edu_co/EaN7piWvRLZPnsgaFBcYQt8Bs9n_GEV6Fk21zeU2ba_bhg?e=rOjTmV)
+
+
