@@ -1,15 +1,16 @@
 ## Reunión de equipo W1
 # Reuniones semana 1
 
-Reunion lunes 21 de agosto de 2023
+Reunion lunes 9 de octubre de 2023
 
 [Acta de reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/lj_torresm1_uniandes_edu_co/Ea7tTpYbAyZPtZSiQ4jkPd0BO26uwLv-_ebDwpimG7ZEHw?e=VX6MfJ)
 
+Reunion sabado 14 de octubre de 2023
 
 # Reunion semana 2
-Reunión lunes 16 de agosto de 2023
+Reunión lunes 16 de octubre de 2023
 
 [Acta de reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ET4sexe8jE5MpzikaxlN18kBo93fnYaQlpbgA5E8XHfsVw?e=Hy72kg)
 
-Reunión sábado 21 de agosto de 2023
+Reunión sábado 21 de octubre de 2023
 
