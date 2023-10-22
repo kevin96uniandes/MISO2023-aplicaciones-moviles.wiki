@@ -7,6 +7,8 @@ Reunion lunes 9 de octubre de 2023
 
 Reunion sabado 14 de octubre de 2023
 
+[Acta de reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/lj_torresm1_uniandes_edu_co/EVYgPp7mj0xFjft5_iWPptcBoC-ZCGVozHSR7hzb0T9qDA?e=8Rcy7D)
+
 # Reunion semana 2
 Reunión lunes 16 de octubre de 2023
 
