@@ -4,6 +4,7 @@
 * [Diseño UX](https://www.figma.com/proto/rQQAERuUYmyVNUE8WxUECa/Spotify-UI-(Community)?type=design&node-id=191-167&t=lrmuqLAanlEggCBi-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=191%3A167&mode=design)
 * [Reuniones](Renuiones-Sprint-Inception)
 * [Flujo de trabajo](Flujo-de-trabajo-GitFlow)
+* [Retrospectiva](Retrospectiva-Inception)
 ----------
 ### Sprint 1
 * [Reuniones](Reuniones‐sprint‐1) 
