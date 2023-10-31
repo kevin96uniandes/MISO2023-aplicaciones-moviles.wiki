@@ -11,3 +11,7 @@ Reunión sabado 28 de octubre de 2023
 [Acta de Reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ET4sexe8jE5MpzikaxlN18kBo93fnYaQlpbgA5E8XHfsVw?e=kNU2Ks)
 
 ### Reuniones semana 2
+
+Reunión lunes 30 de octubre de 2023
+
+[Acta de Reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EX3YdOgbsPJJqJkqf4wtPAkBIgQHxB7lNgUtDqGpHbrk9w?e=b0ORt5)
