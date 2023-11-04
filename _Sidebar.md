@@ -8,6 +8,7 @@
 ----------
 ### Sprint 1
 * [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
+* [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Reuniones](Reuniones‐sprint‐1) 
 ---------
 ### Sprint 2
