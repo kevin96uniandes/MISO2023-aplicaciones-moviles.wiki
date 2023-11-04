@@ -4,6 +4,8 @@
 
 # Diagrama de componentes:
 
+![VistaComponentes](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/e78e2373-360d-45a4-aa87-00a5dcf64618)
+
 # Diagrama de clases:
 
 # Diagrama de paquetes:
