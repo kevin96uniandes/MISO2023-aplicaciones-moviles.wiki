@@ -12,3 +12,6 @@
 * Documentar y ejecutar escenarios para realizar pruebas de extremo a extremo automatizadas para el grupo de crear álbum y consultar el catálogo de álbumes.
 * Detectar y documentar posibles defectos funcionales y no funcionales sobre la aplicación con base en los escenarios de prueba.
 * Registrar los defectos encontrados en un sistema de registro de incidencias y asignar responsable de su solución.
+
+## Duración de la iteración de pruebas
+La estrategia se desarrollará durante 1 semana.
