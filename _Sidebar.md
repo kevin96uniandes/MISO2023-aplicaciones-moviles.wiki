@@ -7,6 +7,7 @@
 * [Retrospectiva](Retrospectiva-Inception)
 ----------
 ### Sprint 1
+* [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema)
 * [Reuniones](Reuniones‐sprint‐1) 
 ---------
 ### Sprint 2
