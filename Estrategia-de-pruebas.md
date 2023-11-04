@@ -14,4 +14,4 @@
 * Registrar los defectos encontrados en un sistema de registro de incidencias y asignar responsable de su solución.
 
 ## Duración de la iteración de pruebas
-La estrategia se desarrollará durante 1 semana.
+La estrategia se desarrolla durante 1 semana.
