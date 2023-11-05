@@ -18,4 +18,4 @@ Reunión lunes 30 de octubre de 2023
 
 Reunion Sabado 04 de noviembre de 2023
 
-[Acta 04 de noviembre de 2023](https://uniandes-my.sharepoint.com/:w:/g/personal/ae_silva10_uniandes_edu_co/Edz8HI_ooydLsgzdk-dXhbMBLMVA85GHjRApqnIVm5f1vA?e=icjNNS)
+[Acta 04 de noviembre de 2023](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EaAh6NnvOuhLqwcJA0IRAdEBx-PA81uTKbIo8FMY4YmCMQ?e=MvNF7M)
