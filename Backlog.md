@@ -20,8 +20,10 @@ En esta sección podrás encontrar el backlog de las historias de usuario separa
 |:----|:----|:----|:----|:----|:----|
 |[HU04](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU04)|Consultar la informacion detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la informacion sobre el |5|@ae.silva10| @|
 |[HU06](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU06)|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |5|@LuisaTorresMon| @|
+|[HU15](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU15)|Agregar un album a un artista|Como coleccionista quiero agregar un album a un artista para actualizar su informacion |8|@ae.silva10| @|
+
+### Backlog 
 |[HU08](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU08)|Asociar tracks con un album| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| 8 |@kevin96uniandes| @|
 |[HU10](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU10)|Agregar artistas favoritos|Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales| 8|@jaromerog12| @|
-|[HU15](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU15)|Agregar un album a un artista|Como coleccionista quiero agregar un album a un artista para actualizar su informacion |8|@ae.silva10| @|
 |[HU11](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU11)|Agregar álbum a coleccionista|Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo |8|@LuisaTorresMon| @|
 |[HU09](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/wiki/HU09)|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión| 8|@jaromerog12| @|
