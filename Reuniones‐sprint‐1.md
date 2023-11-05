@@ -15,3 +15,7 @@ Reunión sabado 28 de octubre de 2023
 Reunión lunes 30 de octubre de 2023
 
 [Acta de Reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EX3YdOgbsPJJqJkqf4wtPAkBIgQHxB7lNgUtDqGpHbrk9w?e=b0ORt5)
+
+Reunion Sabado 04 de noviembre de 2023
+
+[Acta 04 de noviembre de 2023](https://uniandes-my.sharepoint.com/:w:/g/personal/ae_silva10_uniandes_edu_co/Edz8HI_ooydLsgzdk-dXhbMBLMVA85GHjRApqnIVm5f1vA?e=icjNNS)
