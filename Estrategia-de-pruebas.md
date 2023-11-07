@@ -6,6 +6,4 @@
 
 [Link del documento](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/Eftyodrz-sFHrxtWUS1HfzsB_UQvqMoe1L1WLqMD4NRdkQ?e=89isfC)
 
-[Link del archivo de test]
-
 [Link del repositorio de issues](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/issues)
