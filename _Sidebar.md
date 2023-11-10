@@ -11,6 +11,7 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Reuniones](Reuniones‐sprint‐1) 
 * [Apk Iteracion 1](https://uniandes-my.sharepoint.com/:u:/g/personal/k_maldonadod_uniandes_edu_co/EY9XObmrhFNNgwD-k1IrYnABpCm0eVFN2E9Oy9yGUJU9Zg?e=sTmCrv)
+* [Retrospectiva](Retrospectiva-Sprint-1) 
 ---------
 ### Sprint 2
 * [Reuniones](Reuniones-sprint-2)
