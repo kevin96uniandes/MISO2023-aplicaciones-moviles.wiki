@@ -1,5 +1,9 @@
 # Reuniones sprint 2
 
-### Reuniones semana 1
+### Reuniones semana 5
 
-### Reuniones semana 2
+Reunión lunes 6 de noviembre de 2023
+
+[Acta de Reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EZMkm77ZXvJGmy3ScdkaLwcBLjUb8zezgD1kEJ27hSjUKg?e=AldKdK)
+
+### Reuniones semana 6
