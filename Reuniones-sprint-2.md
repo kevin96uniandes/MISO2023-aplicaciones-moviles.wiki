@@ -6,7 +6,7 @@ Reunión lunes 6 de noviembre de 2023
 
 [Acta de Reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EZMkm77ZXvJGmy3ScdkaLwcBLjUb8zezgD1kEJ27hSjUKg?e=AldKdK)
 
-Reunión sabado 12 de noviembre de 2023
+Reunión sabado 11 de noviembre de 2023
 
 [Acta de reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EWHpfsU7tRtLqVp5I8KrlsIBx1JCxrZWGARCDylcaZ48tQ?e=tuPknI)
 
