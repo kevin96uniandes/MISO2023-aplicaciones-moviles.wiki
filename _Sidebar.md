@@ -17,6 +17,9 @@
 ---------
 ### Sprint 2
 * [Reuniones](Reuniones-sprint-2)
+* [Informe microoptimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUocWwQY-xBDnHFU9QKmgZUBud0RUQPr656ZR6b48UnY7Q?e=HahwPu)
+* [Perfilamiento de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ETSxBKZCwUpIj4vMA7phHDUBt6otpb3AdANriHyZh6iiEQ?e=suvenv)
+
 ---------
 ### Sprint 3
 * [Reuniones](Reuniones-sprint-3)
