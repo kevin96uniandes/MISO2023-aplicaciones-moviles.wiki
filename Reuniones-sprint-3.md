@@ -4,18 +4,17 @@
 
 Reunión lunes 20 de noviembre de 2023
 
-[Acta de Reunión]()
+[Acta de Reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EVB4MVJj2qpAoKqdG200YnABB6dX_fthtSnLegIsrZN6Dg?e=vj6e7B)
 
 Reunión sábado 25 de noviembre de 2023
 
-[Acta de reunión]()
+
 
 ### Reuniones semana 2
 
 Reunión lunes 27 de noviembre de 2023
 
-[Acta de Reunión]()
+
 
 Reunión sábado 2 de diciembre de 2023
 
-[Acta de reunión]()
