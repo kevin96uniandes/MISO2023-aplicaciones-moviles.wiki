@@ -22,6 +22,7 @@
 * [Apk Iteracion 2](https://uniandes-my.sharepoint.com/:u:/g/personal/lj_torresm1_uniandes_edu_co/ER7xuFVCCcVFkG0IsCuBz0cBOQ6f04c_D85Cvq5LVV0m3Q?e=fQ1azc)
 * [Informe microoptimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUocWwQY-xBDnHFU9QKmgZUBud0RUQPr656ZR6b48UnY7Q?e=HahwPu)
 * [Perfilamiento de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ETSxBKZCwUpIj4vMA7phHDUBt6otpb3AdANriHyZh6iiEQ?e=suvenv)
+* [Retrospectiva](Retrospectiva-Sprint-2)
 
 ---------
 ### Sprint 3
