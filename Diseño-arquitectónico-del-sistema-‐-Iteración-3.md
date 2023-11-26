@@ -15,7 +15,7 @@
 
 ## Diagrama de clases
 
-![VistaClases](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/5dce6a7f-d2c6-4fee-94f8-6ef096e8967f)
+![VistaClases](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/22e8dcc0-4071-4a97-843a-21a901243523)
 
 ## Diagrama de paquetes
 
