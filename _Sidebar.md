@@ -27,3 +27,6 @@
 ---------
 ### Sprint 3
 * [Reuniones](Reuniones-sprint-3)
+* [Informe microoptimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/Ed9HwfNNxU1PjMZ0MZdBddEB7xbiru2_Xc_-C17yJvalAw?e=I5bR9o)
+* [Informa accesibilidad de la aplicacion](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ERlA2jGhepBPs6IjgSA95MIBEShiBBFkqiDxfvArmNM8yA?e=8wGUiJ)
+* [Resultados pruebas AccessibilityScanner](https://uniandes-my.sharepoint.com/:u:/g/personal/k_maldonadod_uniandes_edu_co/EQ8PML1J8WNItqKsX-K4j9oBCMOEhBGjwJ-HGcq15JGCmg?e=YacjuR)
