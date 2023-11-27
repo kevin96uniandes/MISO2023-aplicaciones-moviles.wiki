@@ -1,3 +1,21 @@
+## Resultados de las pruebas E2E con Espresso:
+
+* Para AlbumsTest:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/88d72f5e-b348-4aff-8c03-155e2209dfd3)
+
+* Para ListCollectorsEspressoTests:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/9cd684d3-715d-4f25-9a43-392f080a7d07)
+
+* Para PerformerTest:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/4f9ed56f-a1ad-463b-878a-4ab79aef6bd3)
+
+* Para TracksTest:
+ 
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/516f4f69-40b8-4b96-8a68-1271e3f7d26a)
+
 ## Resultados de las pruebas de reconocimiento - Monkey
 
 * Se ejecutaron 100 eventos aleatorios:
