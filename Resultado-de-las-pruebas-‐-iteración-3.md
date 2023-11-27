@@ -23,3 +23,6 @@ https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/12395196
 * Se ejecutaron 6000 eventos aleatorios:
 
 https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/32d5b6fd-8dee-4070-9868-03cbf6af188f
+
+## Resultados de las pruebas de reconocimiento - Firebase
+
