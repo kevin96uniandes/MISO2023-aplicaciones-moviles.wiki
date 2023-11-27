@@ -54,5 +54,7 @@ https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/12395196
 
 https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/32d5b6fd-8dee-4070-9868-03cbf6af188f
 
+Análisis: Después de ejecutar las pruebas aleatorias, la aplicación se comportó según lo esperado y no se generó ningún crash en la aplicación. Del monkey podemos concluir que en ocasiones se queda atrapado en una sola actividad y vuelve a realizar las mismas acciones una y otra vez sobre la misma pantalla, por lo que llega a un punto en el que no hace sentido seguir haciendo lo mismo sobre la misma actividad. Es por esto que sería bueno agregarle memoria para evitar que se quede atrapado y así pueda continuar explorando diferentes pantallas.
+
 ## Resultados de las pruebas de reconocimiento - Firebase
 
