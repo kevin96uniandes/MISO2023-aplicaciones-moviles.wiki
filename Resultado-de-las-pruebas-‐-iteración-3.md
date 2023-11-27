@@ -54,7 +54,27 @@ https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/12395196
 
 https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/32d5b6fd-8dee-4070-9868-03cbf6af188f
 
-Análisis: Después de ejecutar las pruebas aleatorias, la aplicación se comportó según lo esperado y no se generó ningún crash en la aplicación. Del monkey podemos concluir que en ocasiones se queda atrapado en una sola actividad y vuelve a realizar las mismas acciones una y otra vez sobre la misma pantalla, por lo que llega a un punto en el que no hace sentido seguir haciendo lo mismo sobre la misma actividad. Es por esto que sería bueno agregarle memoria para evitar que se quede atrapado y así pueda continuar explorando diferentes pantallas.
+**Análisis:** Después de ejecutar las pruebas aleatorias, la aplicación se comportó según lo esperado y no se generó ningún crash en la aplicación. Del monkey podemos concluir que en ocasiones se queda atrapado en una sola actividad y vuelve a realizar las mismas acciones una y otra vez sobre la misma pantalla, por lo que llega a un punto en el que no hace sentido seguir haciendo lo mismo sobre la misma actividad. Es por esto que sería bueno agregarle memoria para evitar que se quede atrapado y así pueda continuar explorando diferentes pantallas.
 
 ## Resultados de las pruebas de reconocimiento - Firebase
+
+Para realizar las pruebas se creó una nueva app en la consola de Firebase y se ejecutó el test inicial en el dispositivo por defecto: Pixel 5, nivel de API 30.
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/326db142-bde1-47cd-872b-349c42ce7e1d)
+
+La prueba tomó 5 minutos y 8 segundos en ejecutarse y descubrió 3 actividades y 49 pantallas:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/e37344ec-0a2f-4c59-a694-c5423d9b55e6)
+
+Además, tomo screenshots de las 49 pantallas que encontró:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/82c521bb-cd3a-4af1-9cc6-102098813367)
+
+Y almacenó el video de la ejecución de la prueba:
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/f6b15f6e-6fad-406d-a931-f53b906a9a7e)
+
+Finalmente, graficó el consumo de recursos de la aplicación a lo largo de la prueba, se puede observar que el consumo de CPU no supera el 20% y la mayor parte de la prueba, es menor al 10%, por lo que se puede concluir que el uso de CPU en nuestra app es óptimo.
+
+![image](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/ee1b638d-7986-4245-b789-9d3fddffc7cc)
 
