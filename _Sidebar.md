@@ -27,6 +27,7 @@
 ---------
 ### Sprint 3
 * [Diseño arquitectónico del sistema](Diseño-arquitectónico-del-sistema-‐-Iteración-3)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lj_torresm1_uniandes_edu_co/EUIRPQzh2RxIjFrAfsMd2FEBz-zW_sM83cY6Cd7gvuAsbw?e=PpMDRd)
 * [Resultados de las pruebas](Resultado-de-las-pruebas-‐-iteración-3)
 * [Reuniones](Reuniones-sprint-3)
 * [Informe micro-optimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/Ed9HwfNNxU1PjMZ0MZdBddEB7xbiru2_Xc_-C17yJvalAw?e=I5bR9o)
