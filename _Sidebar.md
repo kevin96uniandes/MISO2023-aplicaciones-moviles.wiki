@@ -23,6 +23,8 @@
 * [Informe microoptimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUocWwQY-xBDnHFU9QKmgZUBud0RUQPr656ZR6b48UnY7Q?e=HahwPu)
 * [Perfilamiento de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ETSxBKZCwUpIj4vMA7phHDUBt6otpb3AdANriHyZh6iiEQ?e=suvenv)
 * [Retrospectiva](Retrospectiva-Sprint-2)
+* [Reflexión de la estimación](Estimación-de-la-iteración-2#reflexión)
+* [Grafica de velocidad](Estimación-de-la-iteración-2#burndown-chart)
 
 ---------
 ### Sprint 3
