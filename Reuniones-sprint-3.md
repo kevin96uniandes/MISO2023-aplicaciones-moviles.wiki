@@ -18,3 +18,4 @@ Reunión lunes 27 de noviembre de 2023
 
 Reunión sábado 2 de diciembre de 2023
 
+[Acta de Reunión](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EXSKRqKH5hxBqvmgTM-Rg1YBr4Ygw_RBJDVLqFFro6Q1SQ?e=xXCZ5K)
