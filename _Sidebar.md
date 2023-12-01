@@ -34,6 +34,6 @@
 * [Reuniones](Reuniones-sprint-3)
 * [Informe micro-optimizaciones de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/Ed9HwfNNxU1PjMZ0MZdBddEB7xbiru2_Xc_-C17yJvalAw?e=I5bR9o)
 * [Informe de accesibilidad de la aplicación](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/ERlA2jGhepBPs6IjgSA95MIBEShiBBFkqiDxfvArmNM8yA?e=8wGUiJ)
-* [APK iteracion 3](https://uniandes-my.sharepoint.com/:u:/g/personal/k_maldonadod_uniandes_edu_co/ESdAqKXfrqdIqQfevlMi7lMBvKexHbv4Uqb4afudwNA3Dw?e=MRvKev)
+* [APK iteracion 3](https://uniandes-my.sharepoint.com/:u:/g/personal/k_maldonadod_uniandes_edu_co/EYK-0g9Qs8VCtzHTCZLgdQYBiDrTfQzt2cifxTDlmlvbTQ?e=N9Bnwi)
 * [Resultados de las pruebas con AccessibilityScanner](https://uniandes-my.sharepoint.com/:u:/g/personal/k_maldonadod_uniandes_edu_co/EQ8PML1J8WNItqKsX-K4j9oBCMOEhBGjwJ-HGcq15JGCmg?e=YacjuR)
 * [Reporte de perfilamiento app](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EZKFQIOjizdMiEF06nv9NhMBiiY9UM70zFI8-SZW9BeGQg?e=ha9Arb)
