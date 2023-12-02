@@ -19,4 +19,5 @@
 
 ## Diagrama de paquetes
 
-![VistaPaquetes](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/4a2171c1-86f8-471c-b9b0-565e860ce928)
+![VistaPaquetes](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/fe0d17db-65ca-4897-8005-9758a1d58d87)
+
