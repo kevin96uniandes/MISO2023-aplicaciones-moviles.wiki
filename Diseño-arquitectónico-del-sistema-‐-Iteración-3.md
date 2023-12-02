@@ -11,7 +11,7 @@
 
 ## Diagrama de componentes
 
-![VistaComponentes](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/cd94cdab-1f6e-4ac9-942a-3511164f593b)
+![VistaComponentes](https://github.com/kevin96uniandes/MISO2023-aplicaciones-moviles/assets/123951967/4fa86b19-a3ef-4de3-bda0-a2898d7a3585)
 
 ## Diagrama de clases
 
